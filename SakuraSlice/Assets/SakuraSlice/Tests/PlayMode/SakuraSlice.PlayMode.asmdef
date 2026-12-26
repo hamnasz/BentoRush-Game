@@ -1,7 +1,0 @@
-{
-  "name": "SakuraSlice.PlayMode",
-  "rootNamespace": "SakuraSlice.Tests",
-  "references": ["SakuraSlice.Runtime", "SakuraSlice.Domain", "UnityEngine.UI", "Unity.InputSystem"],
-  "optionalUnityReferences": ["TestAssemblies"],
-  "autoReferenced": false
-}
