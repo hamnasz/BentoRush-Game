@@ -1,0 +1,6 @@
+{
+  "name": "SakuraSlice.Domain",
+  "rootNamespace": "SakuraSlice",
+  "autoReferenced": true,
+  "noEngineReferences": true
+}
