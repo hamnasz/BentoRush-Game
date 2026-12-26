@@ -1,0 +1,14 @@
+Startup ms 2072
+PASS  New café with empty till and three carry slots
+PASS  Click a station and pick up a freshly baked pizza
+PASS  Serve a real queued diner
+PASS  Collect a payment
+PASS  Open both shops, settings, pause and resume
+PASS  Wash a used table
+PASS  Start a Cherry Blossom Rush
+PASS  Upgrade the oven
+PASS  Hire first worker
+PASS  Write café progress
+PASS  Restore coins, worker and oven
+Thirty native frames incl. HUD: 0.6988452s
+Sound: Audio ready; queued 103
