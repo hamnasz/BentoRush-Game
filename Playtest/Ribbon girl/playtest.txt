@@ -1,0 +1,22 @@
+Startup ms 4461
+PASS  New café with empty till and three carry slots
+PASS  Click a station and pick up a freshly baked pizza
+PASS  Serve a real queued diner
+PASS  Collect a payment
+PASS  Open both shops, settings, pause and resume
+PASS  Wash a used table
+PASS  Start a Cherry Blossom Rush
+PASS  Upgrade the oven
+PASS  Hire first worker
+PASS  Write café progress
+PASS  Restore coins, worker and oven
+hero-walk-right: 3.70 m/s, 4 full steps, planted foot slides 0.4 cm at most, lowest toe joint 5.4 cm
+hero-walk-front: 3.70 m/s, 4 full steps, planted foot slides 0.6 cm at most, lowest toe joint 5.5 cm
+hero-run-left: 5.10 m/s, 4 full steps, planted foot slides 0.6 cm at most, lowest toe joint 5.3 cm
+hero-run-away: 5.10 m/s, 4 full steps, planted foot slides 0.3 cm at most, lowest toe joint 5.3 cm
+hero-carry-front: 3.70 m/s, 4 full steps, planted foot slides 0.6 cm at most, lowest toe joint 5.5 cm
+hero-carry-right: 3.70 m/s, 4 full steps, planted foot slides 0.4 cm at most, lowest toe joint 5.4 cm
+Room bake after a purchase: 4046 ms
+Player character alone: 9.95 ms a frame
+Thirty native frames incl. HUD: 2.0527634s
+Sound: Windows audio unavailable (4); queued 0
