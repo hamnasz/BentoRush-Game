@@ -1,0 +1,559 @@
+{
+  "schema_version": 1,
+  "title": "Sakura Slice",
+  "art_direction_brief": "ART_DIRECTION.md",
+  "assets": [
+    {
+      "id": "RoundBox",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/RoundBox.obj",
+      "vertices": 726,
+      "triangles": 1200,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "RoundBall",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/RoundBall.obj",
+      "vertices": 672,
+      "triangles": 1216,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "BevelDisc",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/BevelDisc.obj",
+      "vertices": 320,
+      "triangles": 512,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "Donut",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/Donut.obj",
+      "vertices": 480,
+      "triangles": 960,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "ArchRim",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/ArchRim.obj",
+      "vertices": 424,
+      "triangles": 212,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "ArchFill",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/ArchFill.obj",
+      "vertices": 162,
+      "triangles": 104,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "HairLock",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/HairLock.obj",
+      "vertices": 272,
+      "triangles": 480,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "Petal",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/Petal.obj",
+      "vertices": 272,
+      "triangles": 480,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "Leaf",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/Leaf.obj",
+      "vertices": 272,
+      "triangles": 480,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "PizzaCrust",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/PizzaCrust.obj",
+      "vertices": 440,
+      "triangles": 720,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "FlowerPot",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/FlowerPot.obj",
+      "vertices": 320,
+      "triangles": 512,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "ChefCap",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/ChefCap.obj",
+      "vertices": 288,
+      "triangles": 448,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "pizza",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/pizza.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "coin",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/coin.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "oven",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/oven.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "shoe",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/shoe.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "table",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/table.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "chef",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/chef.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "tray",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/tray.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "bag",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/bag.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "sparkle",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/sparkle.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "flower",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/flower.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "settings",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/settings.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "pause",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/pause.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "people",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/people.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "sound",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/sound.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "upgrade",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/upgrade.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "heart",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/heart.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "happy",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/happy.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "neutral",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/neutral.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "impatient",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/impatient.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    },
+    {
+      "id": "satisfied",
+      "role": "UI sticker",
+      "path": "Assets/Resources/SakuraSlice/UI/satisfied.png",
+      "technical": {
+        "dimensions": "128x128",
+        "alpha": true,
+        "anchor": "center",
+        "filtering": "bilinear",
+        "frames": 1
+      },
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": false
+      }
+    }
+  ]
+}
