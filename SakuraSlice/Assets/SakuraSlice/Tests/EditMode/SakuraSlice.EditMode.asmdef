@@ -1,0 +1,8 @@
+{
+  "name": "SakuraSlice.EditMode",
+  "rootNamespace": "SakuraSlice.Tests",
+  "references": ["SakuraSlice.Domain"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}
