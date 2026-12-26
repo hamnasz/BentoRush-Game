@@ -36,6 +36,10 @@ What is here
   SakuraSlice\Desktop\Rasterizer.cs (class Lighting); the tone curve and
   vignette are in Grade(); oak and brick are in Geometry.cs (SurfaceTexture).
   The older pictures directly inside Playtest show the previous look.
+* Object detail: pizzas, ovens, windows, baseboards, table legs, napkin holders
+  and potted sakura use fourteen extra meshes. Tools\GenerateArt.py makes the
+  meshes and class SceneDetail in Desktop\CafeScene.cs places them. The Unity
+  version doesn't place them yet.
 * Playtest\Ribbon girl contains frame strips of her in the game and the test
   results. That run used Mono on Linux, not Windows.
 * Original game brief.txt records the requested scope, including unfinished

@@ -1,4 +1,4 @@
-Startup ms 4461
+Startup ms 3505
 PASS  New café with empty till and three carry slots
 PASS  Click a station and pick up a freshly baked pizza
 PASS  Serve a real queued diner
@@ -16,7 +16,8 @@ hero-run-left: 5.10 m/s, 4 full steps, planted foot slides 0.6 cm at most, lowes
 hero-run-away: 5.10 m/s, 4 full steps, planted foot slides 0.3 cm at most, lowest toe joint 5.3 cm
 hero-carry-front: 3.70 m/s, 4 full steps, planted foot slides 0.6 cm at most, lowest toe joint 5.5 cm
 hero-carry-right: 3.70 m/s, 4 full steps, planted foot slides 0.4 cm at most, lowest toe joint 5.4 cm
-Room bake after a purchase: 4046 ms
-Player character alone: 9.95 ms a frame
-Thirty native frames incl. HUD: 2.0527634s
+Ninety scene frames, 5 guests and staff: 37.3 ms each
+Room bake after a purchase: 3007 ms
+Player character alone: 11.05 ms a frame
+Thirty native frames incl. HUD: 1.9492544s
 Sound: Windows audio unavailable (4); queued 0

@@ -136,6 +136,160 @@
       }
     },
     {
+      "id": "Pepperoni",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/Pepperoni.obj",
+      "vertices": 180,
+      "triangles": 288,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "BasilLeaf",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/BasilLeaf.obj",
+      "vertices": 234,
+      "triangles": 384,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "BubblyCheese",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/BubblyCheese.obj",
+      "vertices": 577,
+      "triangles": 1104,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "ArchBrick",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/ArchBrick.obj",
+      "vertices": 726,
+      "triangles": 1200,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "Rivet",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/Rivet.obj",
+      "vertices": 126,
+      "triangles": 196,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "Coal",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/Coal.obj",
+      "vertices": 72,
+      "triangles": 108,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "Peel",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/Peel.obj",
+      "vertices": 276,
+      "triangles": 324,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "WindowFrame",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/WindowFrame.obj",
+      "vertices": 506,
+      "triangles": 484,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "Baseboard",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/Baseboard.obj",
+      "vertices": 140,
+      "triangles": 70,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "TableLeg",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/TableLeg.obj",
+      "vertices": 324,
+      "triangles": 576,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "IronFoot",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/IronFoot.obj",
+      "vertices": 1516,
+      "triangles": 2352,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "NapkinFan",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/NapkinFan.obj",
+      "vertices": 602,
+      "triangles": 560,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "SakuraBranch",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/SakuraBranch.obj",
+      "vertices": 108,
+      "triangles": 198,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
+      "id": "BlossomPuff",
+      "role": "editable 3D mesh",
+      "path": "Assets/Resources/SakuraSlice/Meshes/BlossomPuff.obj",
+      "vertices": 532,
+      "triangles": 952,
+      "source": {
+        "kind": "original procedural",
+        "url_or_tool": "Tools/GenerateArt.py"
+      }
+    },
+    {
       "id": "pizza",
       "role": "UI sticker",
       "path": "Assets/Resources/SakuraSlice/UI/pizza.png",
