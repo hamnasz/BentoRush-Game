@@ -30,6 +30,12 @@ What is here
 * Character contains the three supplied images, the original handoff note
   (written before she was made) and Generator, the scripts that build her.
   The Unity version of the game still uses its old player character.
+* Graphics: Blinn-Phong and hemisphere light with a rim on characters, oak and
+  brick computed in code, corner occlusion, soft contact shade, and a filmic
+  tone curve with a warm vignette. Light colours are at the top of
+  SakuraSlice\Desktop\Rasterizer.cs (class Lighting); the tone curve and
+  vignette are in Grade(); oak and brick are in Geometry.cs (SurfaceTexture).
+  The older pictures directly inside Playtest show the previous look.
 * Playtest\Ribbon girl contains frame strips of her in the game and the test
   results. That run used Mono on Linux, not Windows.
 * Original game brief.txt records the requested scope, including unfinished
